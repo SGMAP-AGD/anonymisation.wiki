@@ -5,7 +5,7 @@ Bienvenue sur la documentation collaborative du sujet anonymisation.
 ## Technique
 
 
-#Des méthodes 
+#[[Des méthodes]]
 
 
 #Des exemples
