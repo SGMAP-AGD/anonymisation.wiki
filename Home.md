@@ -9,6 +9,8 @@ Bienvenue sur la documentation collaborative du sujet anonymisation.
 
 
 #Des exemples
+* [la base transparence santé](transparence)
+
 
 
 #Bibliographie intelligente:
