@@ -10,7 +10,7 @@ Bienvenue sur la documentation collaborative du sujet anonymisation.
 
 #Des exemples
 * [la base transparence santé](transparence)
-* [L'enquête "Vols, violences et sécurité"](L'enquête "Vols, violences et sécurité")
+* [L'enquête "Vols, violences et sécurité"](Sondage)
 
 
 
