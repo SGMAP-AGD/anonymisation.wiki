@@ -10,6 +10,7 @@ Bienvenue sur la documentation collaborative du sujet anonymisation.
 
 #Des exemples
 * [la base transparence santé](transparence)
+* [L'enquête "Vols, violences et sécurité"](L'enquête "Vols, violences et sécurité")
 
 
 
@@ -21,5 +22,6 @@ Bienvenue sur la documentation collaborative du sujet anonymisation.
 
 ##Technique
  * [Une introduction claire et en francais de l'anonymisation](http://www.benjamin-nguyen.fr/papers/ss.pdf)
+
 
 
