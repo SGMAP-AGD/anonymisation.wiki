@@ -21,6 +21,15 @@ Regardons les étapes de la démarche d'anonymisation sur ce cas précis.
    Nous souhaitons garder les montants des avantages et la date. 
    Puisque nous allons regrouper plusieurs avantages, nous allons accepter de ne pas garder la nature de l'avantage, et les informations concernant les conventions. Ce n'est que dans un second temps que nous observerons comment il est possible de conserver ces informations. 
 
+5 - C'est une étape qu'il faut peut-être remonter et à ne pas dissocier du point précédent. Il faut avoir un vrai travail d'analyse de l'information contenue dans une donnée.
+* Par soucis de simplicité uniquement on supprimera les variables dont l'information est redondante. Par exemple, le codage de la région si on a le département, ou la variable année si on a la date par ailleurs.
+* On veillera à la "propreté des variables" en effet, si on a un département codé "AIN" et un autre codé "Ain", on pourra à tort les considérer comme deux modalités distinctes. Il en suivra, lors du processus d'anonymisation, une perte d'information trop grande puisqu'on voudra avoir à la fois k personnes dans "AIN" et k personnes dans "Ain".
+* On fera attention au caractère atomique de l'information. Est-ce qu'on a une seule information dans une modalité. Par exemple si on a une modalité "cancer du doigt" et une modalité "cancer de l'orteil", on peut se retrouver dans une situation avec une variable sensible qui semble à tort bien contrôlée : Je ne sais pas si la personne dans la case à un cancer du doigt ou de l'orteil mais je sais qu'elle a un un cancer, ce qui n'est pas anodin.
+
+Dans le cas présent, on travail sur le code postal. Il faut avoir conscience que l'on peut passer beaucoup de temps à améliorer la qualité de quelque chose que l'on va ensuite agréger. On peut dans un premier temps accepter d'avoir une modalité "non répondu" assez répandue. En effet, si le code postal "7515" est transformé en "non répondu", on aura une catégorie "non répondu" artificiellement plus grande et une catégorie "75015" artificiellement trop petite. Gonfler la partie sans information ne relever que d'un excès de prudence.
+
+
+
 
 
 
