@@ -7,7 +7,7 @@ Regardons les étapes de la démarche d'anonymisation sur ce cas précis.
 
 1 - Déclarer à la Cnil que l'on va utiliser ce jeu de données avec comme finalité de l'anonymiser.
 
-2 - Séparer les données qui concerne les personnes physiques et celles qui concernent le personnes morales. Le fichier relatif aux établissements et associations peut être diffusé tel quel (voir l'[l'avis de la cour de cassation](https://www.courdecassation.fr/jurisprudence_2/premiere_chambre_civile_568/268_17_33850.html) sur la vie privée des personnes morales).
+2 - Séparer les données qui concerne les personnes physiques et celles qui concernent le personnes morales. Le fichier relatif aux établissements et associations peut être diffusé tel quel (voir [l'avis de la cour de cassation](https://www.courdecassation.fr/jurisprudence_2/premiere_chambre_civile_568/268_17_33850.html) sur la vie privée des personnes morales).
 
 3 - Quelles sont les variables identifiantes, sensibles ?
     Dans ce jeu de données, les professionnels de santé sont désigné nominativement. Le prénom et le nom sont évidement des éléments identifiants. Ces données sont directement identifiantes, elles vont être supprimées. Un autre identifiant est aussi indiqué "benef_identifiant_valeur", on le supprime aussi. La nature de cette identifiant est elle un quasi-identifiant.
