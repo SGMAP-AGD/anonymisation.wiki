@@ -24,7 +24,7 @@ Il existe deux grandes approches d'anonymisation :
 + La [randomisation](randomisation), qui altère la véracité des données afin d'affaiblir le lien entre les données et l'individu et de rendre les données suffisamment incertaines afin qu'elles ne puissent plus être rattachées à un individu en particulier.  Méthodes : ajout de bruit, permutation, confidentialité différentielle.
 + La [généralisation](generalisation), qui dilue les attributs des personnes concernées en modifiant leur échelle ou leur ordre de grandeur respectif (en passant d'une échelle communale à une échelle régionale, par exemple). Méthodes : k-anonymisation, l-diversité, t-proximité.
 
-Notre [guide de l'anonymisation](guide-de-l'anonymisation) détaille ces différentes approches.  
+Notre [guide de l'anonymisation](Guide-de-l'anonymisation) détaille ces différentes approches.  
 
 Attention, **la pseudonymisation, qui consiste à retirer toute variable directement identifiante, n'est pas considérée comme une technique d'anonymisation**. Dès lors qu'il existe une table de correspondance entre un numéro et l'identification d'une personne, les jeux de données comportant le numéro d'identification ne sont pas considérés comme anonymes. En cas de recours à un algorithme de hachage, il est nécessaire que celui-ci fasse intervenir un secret, lui-même détruit dans un délai qui n’a pas encore été défini par la Commission. La position du G29 est que cela n’est pas de l’anonymisation.
 
