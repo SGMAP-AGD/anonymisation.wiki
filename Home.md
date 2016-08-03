@@ -31,7 +31,7 @@ Attention, **la pseudonymisation, qui consiste à retirer toute variable directe
 
 
 #Des exemples
-* [la base transparence santé](transparence)
+* [La base Transparence Santé](Transparence-Santé)
 * [L'enquête "Vols, violences et sécurité"](Sondage)
 
 
