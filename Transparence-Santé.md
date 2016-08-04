@@ -48,9 +48,13 @@ Il faut réfléchir aux variables qui peuvent être considérées comme des vari
 ***
 
 5 - **Appliquer un algorithme de k-anonymisation**  
-Une fois nos variables sélectionnés, on peut appliquer notre algorithme de k-anonymisation. Au préalable, il faut choisir un ordre de variables. En général, on place les variables les moins importantes en premières et les variables dont le coût de modification est le plus grand en dernière position.
+Une fois nos variables sélectionnés, on peut appliquer notre algorithme de k-anonymisation. Au préalable, il faut choisir un ordre de variables. En général, on place les variables les moins importantes en premières et les variables dont le coût de modification est le plus grand en dernière position.  
 
+***  
 
+5 - **Compléter par les données INSEE**  
+Afin d'enrichir notre travail, il peut être intéressant de compléter ces données des professionnels de santé ayant reçu un avantage avec celles des autres professionnels de santé. Pour ce faire, il suffit de télécharger la base INSEE de recensement des professionnels de santé par département. Ainsi, en fusionnant ces deux bases, on espère réduire le nombre de modalités modifiées - notamment concernant le département - lors de la k anonymisation.  
+Explication : si, dans le cas de la seule base Transparence Santé, j'ai seulement deux professionnels de santé du Pas-de-Calais qui ont reçu un avantage, alors je vais devoir fusionner le département Pas-de-Calais avec un autre département. Si, dans le cas d'une base obtenue à partir de la base Transparence Santé et des informations délivrées par l'INSEE, j'ai deux professionnels de santé du Pas-de-Calais qui ont reçu un avantage et trente autres professionnels de santé du Pas-de-Calais (qui n'ont pas reçu d'avantage), alors je n'aurai pas besoin de modifier la modalité "Pas-de-Calais".
 
 
 
