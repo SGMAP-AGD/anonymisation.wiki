@@ -15,7 +15,7 @@ Regardons les étapes de la démarche d'anonymisation sur ce cas précis.
 
 ***
 
-3 - Quelles sont les variables identifiantes, sensibles ?
+3 - Nettoyage de la base
 Dans ce jeu de données, les professionnels de santé sont désignés nominativement. On va au préalable supprimer les variables identifiantes.
 + **Le prénom et le nom** sont évidemment des éléments identifiants. Ces données sont directement identifiantes, elles doivent être supprimées. 
 + Un autre identifiant est **"benef_identifiant_valeur"**, on le supprime aussi. C'est une variable indirectement identifiante.
@@ -28,14 +28,12 @@ La base présente aussi un certain nombre de doublons : des variables avec des l
 + benef_titre_code plutôt que benef_titre_libelle ;
 + le code postal plutôt que la ville ;
 + benef_qualite_code plutôt que benef_qualite ;
-+ benef_categorie_code plutôt que categorie.
-
-
-
-
-   L'adresse est aussi un élément identifiant. Il s'agit d'une question générale, non spécifique à cette base. On peut en effet l'agréger (voir [ici](localisation)). Par souci de simplicité, nous gardons le code postal sous sa forme départementale (75 et non 75015 : la région est bien moins identifiante que le code postal dans le cas où il n'y a qu'un professionnel de santé par ville) et nous supprimons les adresses précises ("benef_adresse*").
-    
-   La base contient aussi des informations quasi-identifiantes sur le professionnel de santé : sa catégorie, sa spécialité et son titre. Ce sont des quasi-identifiants.
++ benef_categorie_code plutôt que categorie.  
+  
+Enfin, on va recoder certaines variables, de façon à les agréger pour les rendre moins identifiantes :  
++ L'adresse est très identifiante. On ne garde le code postal qu'à condition de le transformer en un code départemental. En effet, le département est moins identifiant, surtout dans le cas où il n'y aurait qu'un professionnel de santé dans une ville, ayant bénéficié d'un avantage (auquel cas il serait tout de suite identifié si on gardait le code postal dans la base.
++ On transforme le montant des avantages en leur équivalent décile, afin d'homogénéiser les modalités et de rendre moins probable l'identification par la connaissance du seul montant.
++ On transforme la date de manière à ne retenir que le mois et l'année.
 
 ***
 
