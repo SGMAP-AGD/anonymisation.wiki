@@ -30,10 +30,12 @@ La base présente aussi un certain nombre de doublons : des variables avec des l
 + benef_qualite_code plutôt que benef_qualite ;
 + benef_categorie_code plutôt que categorie.  
   
-Enfin, on va recoder certaines variables, de façon à les agréger pour les rendre moins identifiantes :  
+On recode certaines variables, de façon à les agréger pour les rendre moins identifiantes :  
 + L'adresse est très identifiante. On ne garde le code postal qu'à condition de le transformer en un code départemental. En effet, le département est moins identifiant, surtout dans le cas où il n'y aurait qu'un professionnel de santé dans une ville, ayant bénéficié d'un avantage (auquel cas il serait tout de suite identifié si on gardait le code postal dans la base.
-+ On transforme le montant des avantages en leur équivalent décile, afin d'homogénéiser les modalités et de rendre moins probable l'identification par la connaissance du seul montant.
-+ On transforme la date de manière à ne retenir que le mois et l'année (xx/20xx).
++ On transforme le montant des avantages en leur équivalent décile, afin d'homogénéiser les modalités et de rendre moins probable l'identification par la connaissance du seul montant (si Monsieur X tombe sur une facture, un ticket de caisse, un indice de la société Y, il pourrait reconnaître directement le bénéficiaire dans la base, si, imaginons, cette dernière ne présente qu'un avantage d'un montant de 58,28€).
++ On transforme la date de manière à ne retenir que le mois et l'année (xx/20xx) (même argument).
+
+Enfin, on considère la nature de l'avantage comme une variable sensible, qui ne sera pas k-anonymisée (c'est l'information principale que l'on apprend de la base).
 
 ***
 
