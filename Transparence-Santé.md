@@ -18,8 +18,9 @@ Regardons les étapes de la démarche d'anonymisation sur ce cas précis.
 3 - Nettoyage de la base
 Dans ce jeu de données, les professionnels de santé sont désignés nominativement. On va au préalable supprimer les variables identifiantes.
 + **Le prénom et le nom** sont évidemment des éléments identifiants. Ces données sont directement identifiantes, elles doivent être supprimées. 
-+ Un autre identifiant est **"benef_identifiant_valeur"**, on le supprime aussi. C'est une variable indirectement identifiante.
-+ **"benef_qualification"** est un champ libre, c'est une variable qui prend des modalités trop précises et peu homogènes. On choisit de ne pas la retenir.  
++ Un autre identifiant est "benef_identifiant_valeur", on le supprime aussi. C'est une variable indirectement identifiante.
++ "benef_qualification" est un champ libre, c'est une variable qui prend des modalités trop précises et peu homogènes. On choisit de ne pas la retenir.  
++ idem pour "benef_objet_social" et "benef_denomination_sociale".
   
 La base présente aussi un certain nombre de doublons : des variables avec des libellés complets et leur équivalent codé. On choisit de ne retenir que les variables codées.  
 + benef_specialite_code plutôt que benef_speicalite_libelle ;
@@ -33,7 +34,7 @@ La base présente aussi un certain nombre de doublons : des variables avec des l
 Enfin, on va recoder certaines variables, de façon à les agréger pour les rendre moins identifiantes :  
 + L'adresse est très identifiante. On ne garde le code postal qu'à condition de le transformer en un code départemental. En effet, le département est moins identifiant, surtout dans le cas où il n'y aurait qu'un professionnel de santé dans une ville, ayant bénéficié d'un avantage (auquel cas il serait tout de suite identifié si on gardait le code postal dans la base.
 + On transforme le montant des avantages en leur équivalent décile, afin d'homogénéiser les modalités et de rendre moins probable l'identification par la connaissance du seul montant.
-+ On transforme la date de manière à ne retenir que le mois et l'année.
++ On transforme la date de manière à ne retenir que le mois et l'année (xx/20xx).
 
 ***
 
