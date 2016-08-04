@@ -11,12 +11,11 @@ Regardons les étapes de la démarche d'anonymisation sur ce cas précis.
 
 ***
 
-2 - On peut éventuellement séparer les données qui concerne les personnes physiques et celles qui concernent les personnes morales. Le fichier relatif aux établissements et associations peut être diffusé tel quel (voir [l'avis de la cour de cassation](https://www.courdecassation.fr/jurisprudence_2/premiere_chambre_civile_568/268_17_33850.html) sur la vie privée des personnes morales).
+2 - **Séparer les données qui concerne les personnes physiques de celles qui concernent les personnes morales**. Le fichier relatif aux établissements et associations peut être diffusé tel quel (voir [l'avis de la cour de cassation](https://www.courdecassation.fr/jurisprudence_2/premiere_chambre_civile_568/268_17_33850.html) sur la vie privée des personnes morales).
 
 ***
 
-3 - Nettoyage de la base
-Dans ce jeu de données, les professionnels de santé sont désignés nominativement. On va au préalable supprimer les variables identifiantes.
+3 - **Nettoyer la base**. Dans ce jeu de données, les professionnels de santé sont désignés nominativement. On va au préalable supprimer les variables identifiantes.
 + **Le prénom et le nom** sont évidemment des éléments identifiants. Ces données sont directement identifiantes, elles doivent être supprimées. 
 + Un autre identifiant est "benef_identifiant_valeur", on le supprime aussi. C'est une variable indirectement identifiante.
 + "benef_qualification" est un champ libre, c'est une variable qui prend des modalités trop précises et peu homogènes. On choisit de ne pas la retenir.  
