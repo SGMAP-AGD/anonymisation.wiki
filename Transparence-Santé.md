@@ -19,7 +19,17 @@ Regardons les étapes de la démarche d'anonymisation sur ce cas précis.
 Dans ce jeu de données, les professionnels de santé sont désignés nominativement. On va au préalable supprimer les variables identifiantes.
 + **Le prénom et le nom** sont évidemment des éléments identifiants. Ces données sont directement identifiantes, elles doivent être supprimées. 
 + Un autre identifiant est **"benef_identifiant_valeur"**, on le supprime aussi. C'est une variable indirectement identifiante.
-+ "benef_qualification" est un champ libre, c'est une variable qui prend des modalités trop précises et peu homogènes. On choisit de ne pas la retenir.
++ **"benef_qualification"** est un champ libre, c'est une variable qui prend des modalités trop précises et peu homogènes. On choisit de ne pas la retenir.  
+  
+La base présente aussi un certain nombre de doublons : des variables avec des libellés complets et leur équivalent codé. On choisit de ne retenir que les variables codées.  
++ benef_specialite_code plutôt que benef_speicalite_libelle ;
++ identifiant_type_code plutôt que identifiant_type ;
++ entreprise_identifiant plutôt que denomination_sociale ;
++ benef_titre_code plutôt que benef_titre_libelle ;
++ le code postal plutôt que la ville ;
++ benef_qualite_code plutôt que benef_qualite ;
++ benef_categorie_code plutôt que categorie.
+
 
 
 
