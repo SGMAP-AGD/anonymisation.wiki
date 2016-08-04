@@ -47,7 +47,8 @@ Il faut réfléchir aux variables qui peuvent être considérées comme des vari
 
 ***
 
-Dans le cas présent, on travaille sur le code postal. Il faut avoir conscience que l'on peut passer beaucoup de temps à améliorer la qualité de quelque chose que l'on va ensuite agréger. On peut dans un premier temps accepter d'avoir une modalité "non répondu" assez répandue. En effet, si le code postal "7515" est transformé en "non répondu", on aura une catégorie "non répondu" artificiellement plus grande et une catégorie "75015" artificiellement trop petite. Gonfler la partie sans information ne releve que d'un excès de prudence.
+5 - **Appliquer un algorithme de k-anonymisation**  
+Une fois nos variables sélectionnés, on peut appliquer notre algorithme de k-anonymisation. Au préalable, il faut choisir un ordre de variables. En général, on place les variables les moins importantes en premières et les variables dont le coût de modification est le plus grand en dernière position.
 
 
 
