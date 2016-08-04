@@ -16,8 +16,13 @@ Regardons les étapes de la démarche d'anonymisation sur ce cas précis.
 ***
 
 3 - Quelles sont les variables identifiantes, sensibles ?
-    Dans ce jeu de données, les professionnels de santé sont désignés nominativement. Le prénom et le nom sont évidemment des éléments identifiants. Ces données sont **directement identifiantes**, elles doivent être supprimées. Un autre identifiant est "benef_identifiant_valeur", on le supprime aussi. Cet attribut est quant à lui qualifié de **quasi-identifiant**.
-    
+Dans ce jeu de données, les professionnels de santé sont désignés nominativement. On va au préalable supprimer les variables identifiantes.
++ **Le prénom et le nom** sont évidemment des éléments identifiants. Ces données sont directement identifiantes, elles doivent être supprimées. 
++ Un autre identifiant est **"benef_identifiant_valeur"**, on le supprime aussi. C'est une variable indirectement identifiante.
++ "benef_qualification" est un champ libre, c'est une variable qui prend des modalités trop précises et peu homogènes. On choisit de ne pas la retenir.
+
+
+
    L'adresse est aussi un élément identifiant. Il s'agit d'une question générale, non spécifique à cette base. On peut en effet l'agréger (voir [ici](localisation)). Par souci de simplicité, nous gardons le code postal sous sa forme départementale (75 et non 75015 : la région est bien moins identifiante que le code postal dans le cas où il n'y a qu'un professionnel de santé par ville) et nous supprimons les adresses précises ("benef_adresse*").
     
    La base contient aussi des informations quasi-identifiantes sur le professionnel de santé : sa catégorie, sa spécialité et son titre. Ce sont des quasi-identifiants.
