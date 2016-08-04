@@ -39,10 +39,9 @@ Enfin, on considère la nature de l'avantage comme une variable sensible, qui ne
 
 ***
 
-4 - Que veut-on garder ?
-   Pour éliminer le caractère personnel, il faut nécessairement enlever de l'information. Nous allons partir de ce qui nous intéresse en premier lieu et que nous voudrons garder.
-   Nous souhaitons garder les montants des avantages et la date. 
-   Puisque nous allons regrouper plusieurs avantages, nous allons accepter de ne pas garder la nature de l'avantage, et les informations concernant les conventions. Ce n'est que dans un second temps que nous observerons comment il est possible de conserver ces informations. 
+4 - Quelle variable souhaite-t-on traiter dans notre k-anonymisation ?  
+Il faut réfléchir aux variables qui peuvent être considérées comme des variables quasi-identifiantes. Quelle information est susceptible d'être connue par tout le monde, ou par une personne tierce ? Pour l'adresse, la ville, la qualité ou la spécialité, c'est évident. Qu'en est-il d'autres variables, comme la date de l'avantage, le montant ou encore sa nature ? Pour les deux premières, l'information peut être connue (un ticket de caisse, un rendez-vous, un ami au courant). Pour la nature, on considère que l'information n'est pas connue et on l'extrait donc des variables considérées lors de la k-anonymisation.
+ 
 
 ***
 
