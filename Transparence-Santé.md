@@ -11,14 +11,14 @@ Regardons les étapes de la démarche d'anonymisation sur ce cas précis.
 
 ***
 
-2 - Séparer les données qui concerne les personnes physiques et celles qui concernent les personnes morales. Le fichier relatif aux établissements et associations peut être diffusé tel quel (voir [l'avis de la cour de cassation](https://www.courdecassation.fr/jurisprudence_2/premiere_chambre_civile_568/268_17_33850.html) sur la vie privée des personnes morales).
+2 - On peut éventuellement séparer les données qui concerne les personnes physiques et celles qui concernent les personnes morales. Le fichier relatif aux établissements et associations peut être diffusé tel quel (voir [l'avis de la cour de cassation](https://www.courdecassation.fr/jurisprudence_2/premiere_chambre_civile_568/268_17_33850.html) sur la vie privée des personnes morales).
 
 ***
 
 3 - Quelles sont les variables identifiantes, sensibles ?
-    Dans ce jeu de données, les professionnels de santé sont désignés nominativement. Le prénom et le nom sont évidemment des éléments identifiants. Ces données sont **directement identifiantes**, elles vont être supprimées. Un autre identifiant est aussi indiqué "benef_identifiant_valeur", on le supprime aussi. Cet attribut est quant à lui qualifié de **quasi-identifiant**.
+    Dans ce jeu de données, les professionnels de santé sont désignés nominativement. Le prénom et le nom sont évidemment des éléments identifiants. Ces données sont **directement identifiantes**, elles doivent être supprimées. Un autre identifiant est "benef_identifiant_valeur", on le supprime aussi. Cet attribut est quant à lui qualifié de **quasi-identifiant**.
     
-   L'adresse est aussi un élément identifiant. Il s'agit d'une question générale, non spécifique à cette base. On peut en effet l'agréger (voir [ici](localisation)). Par soucis de simplicité, nous garderons le code postal et nous supprimerons les adresses précises ("benef_adresse*").
+   L'adresse est aussi un élément identifiant. Il s'agit d'une question générale, non spécifique à cette base. On peut en effet l'agréger (voir [ici](localisation)). Par souci de simplicité, nous gardons le code postal sous sa forme départementale (75 et non 75015 : la région est bien moins identifiante que le code postal dans le cas où il n'y a qu'un professionnel de santé par ville) et nous supprimons les adresses précises ("benef_adresse*").
     
    La base contient aussi des informations quasi-identifiantes sur le professionnel de santé : sa catégorie, sa spécialité et son titre. Ce sont des quasi-identifiants.
 
