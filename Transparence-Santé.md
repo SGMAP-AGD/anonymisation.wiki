@@ -39,6 +39,7 @@ Enfin, on considère la nature de l'avantage comme une variable sensible, qui ne
   
 * On veillera à la "propreté des variables" en effet, si on a un département codé "AIN" et un autre codé "Ain", on pourra à tort les considérer comme deux modalités distinctes. Il en suivra, lors du processus d'anonymisation, une perte d'information trop grande puisqu'on voudra avoir à la fois k personnes dans "AIN" et k personnes dans "Ain".
 * On fera attention au caractère atomique de l'information. Est-ce qu'on a une seule information dans une modalité. Par exemple si on a une modalité "cancer du doigt" et une modalité "cancer de l'orteil", on peut se retrouver dans une situation avec une variable sensible qui semble à tort bien contrôlée : Je ne sais pas si la personne dans la case à un cancer du doigt ou de l'orteil mais je sais qu'elle a un un cancer, ce qui n'est pas anodin.
+* Le problème ne se présente pas vraiment ici, mais on fera également attention à ne pas inutilement multiplier les modalités d'une variable. Dans l'exemple sur les équidés, disponible sur ce dépôt, la variable "Race" comporte deux modalités différentes "Race inconnue" et "inconnue". Il faut au préalable les fusionner, de même que l'on peut considérer remplacer "welsh A", "welsh B", "welsh C" par "welsh", tout simplement.
 
 ***
 
@@ -48,7 +49,10 @@ Il faut réfléchir aux variables qui peuvent être considérées comme des vari
 ***
 
 5 - **Appliquer un algorithme de k-anonymisation**  
-Une fois nos variables sélectionnés, on peut appliquer notre algorithme de k-anonymisation. Au préalable, il faut choisir un ordre de variables. En général, on place les variables les moins importantes en premières et les variables dont le coût de modification est le plus grand en dernière position.  
+Une fois nos variables sélectionnés, on peut appliquer notre algorithme de k-anonymisation. Au préalable, il faut choisir un ordre de variables. En général, on place les variables les moins importantes en premières et les variables dont le coût de modification est le plus grand en dernière position.   
+Dans cet algorithme sont implémentées trois types de méthodes :  
+* méthode "dropped" : lorsque l'algorithme repère une ligne non k-anonymisée, il remplace la modalité par "non renseignée". Si cette opération ne permet pas de construire un groupe de "non renseigné" suffisamment gros, il bascule en méthode "regroup".
+* méthode "regroup" : lorsque l'algorithme repère une ligne non k-anonymisée, il remplace la modalité par "modalité1 ou modalité 2".  [UC]
 
 ***  
 
