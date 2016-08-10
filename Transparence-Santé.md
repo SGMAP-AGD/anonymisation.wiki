@@ -17,11 +17,11 @@ Regardons les étapes de la démarche d'anonymisation sur ce cas précis.
 
 3 - **Nettoyer la base**. Dans ce jeu de données, les professionnels de santé sont désignés nominativement. On va au préalable supprimer les variables identifiantes.
 + **Le prénom et le nom** sont évidemment des éléments identifiants. Ces données sont directement identifiantes, elles doivent être supprimées. 
-+ Un autre identifiant est "benef_identifiant_valeur", on le supprime aussi. C'est une variable indirectement identifiante.
-+ "benef_qualification" est un champ libre, c'est une variable qui prend des modalités trop précises et peu homogènes. On choisit de ne pas la retenir.  
++ Un autre identifiant est **"benef_identifiant_valeur"**, on le supprime aussi. C'est une variable indirectement identifiante.
++ "benef_qualification" est un **champ libre**, c'est une variable qui prend des modalités trop précises et peu homogènes. On choisit de ne pas la retenir.  
 + idem pour "benef_objet_social" et "benef_denomination_sociale".
   
-La base présente aussi un certain nombre de doublons : des variables avec des libellés complets et leur équivalent codé. On choisit de ne retenir que les variables codées.  
+La base présente aussi un certain nombre de **doublons** : des variables avec des libellés complets et leur équivalent codé. On choisit de ne retenir que les variables codées.  
 + benef_specialite_code plutôt que benef_speicalite_libelle ;
 + identifiant_type_code plutôt que identifiant_type ;
 + entreprise_identifiant plutôt que denomination_sociale ;
@@ -31,9 +31,9 @@ La base présente aussi un certain nombre de doublons : des variables avec des l
 + benef_categorie_code plutôt que categorie.  
   
 On recode certaines variables, de façon à les agréger pour les rendre moins identifiantes :  
-+ L'adresse est très identifiante. On ne garde le code postal qu'à condition de le transformer en un code départemental. En effet, le département est moins identifiant, surtout dans le cas où il n'y aurait qu'un professionnel de santé dans une ville, ayant bénéficié d'un avantage (auquel cas il serait tout de suite identifié si on gardait le code postal dans la base.
-+ On transforme le montant des avantages en leur équivalent décile, afin d'homogénéiser les modalités et de rendre moins probable l'identification par la connaissance du seul montant (si Monsieur X tombe sur une facture, un ticket de caisse, un indice de la société Y, il pourrait reconnaître directement le bénéficiaire dans la base, si, imaginons, cette dernière ne présente qu'un avantage d'un montant de 58,28€).
-+ On transforme la date de manière à ne retenir que le mois et l'année (xx/20xx) (même argument).
++ L'adresse est très identifiante. On ne garde le code postal qu'à condition de le **transformer en un code départemental**. En effet, le département est moins identifiant, surtout dans le cas où il n'y aurait qu'un professionnel de santé dans une ville, ayant bénéficié d'un avantage (auquel cas il serait tout de suite identifié si on gardait le code postal dans la base.
++ On transforme **le montant des avantages en leur équivalent décile**, afin d'homogénéiser les modalités et de rendre moins probable l'identification par la connaissance du seul montant (si Monsieur X tombe sur une facture, un ticket de caisse, un indice de la société Y, il pourrait reconnaître directement le bénéficiaire dans la base, si, imaginons, cette dernière ne présente qu'un avantage d'un montant de 58,28€).
++ On transforme la date de manière à **ne retenir que l'année** (même argument).
 
 Enfin, on considère la nature de l'avantage comme une variable sensible, qui ne sera pas k-anonymisée (c'est l'information principale que l'on apprend de la base).  
   
