@@ -26,3 +26,5 @@ Le principal avantage de la confidentialité différentielle tient au fait que d
 * arX
 * CONFID2
 * sdcMicro
+
+Voir [la page dédiée aux outils](https://github.com/SGMAP-AGD/anonymisation/wiki/Les-outils).
