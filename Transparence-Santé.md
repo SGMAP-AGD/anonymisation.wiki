@@ -54,8 +54,8 @@ Dans cet algorithme sont implémentées trois types de méthodes :
 * **méthode "into_unknown"** : lorsque l'algorithme repère une ligne non k-anonymisée, il remplace la modalité par une modalité définie au préalable (non renseigné par exemple). Si cette opération ne permet pas de construire un groupe de "non renseigné" suffisamment gros, il bascule en méthode "regroup".
 * **méthode "remove"** : lorsque l'algorithme repère une ligne non k-anonymisée, il supprime cette ligne.
 * **méthode "regroup[...]"**  
-** **méthode "regroup_with_smallest"** :  regroupe avec la modalité dont l'effectif est minimal.  
-** **méthode "regroup_with_biggest"** : regroupe avec la modalité dont l'effectif est maximal.  
+  * **méthode "regroup_with_smallest"** :  regroupe avec la modalité dont l'effectif est minimal.  
+  * **méthode "regroup_with_biggest"** : regroupe avec la modalité dont l'effectif est maximal.  
 * **méthode "year"** : lorsque l'algorithme repère une ligne non k-anonymisée, il remplace la modalité donnée sous forme d'année par "année1 ou année2", en rapprochant les années les plus proches.
 
 ***  
