@@ -56,7 +56,7 @@ Dans cet algorithme sont implémentées trois types de méthodes :
 * **méthode "regroup[...]"**  
   * **méthode "regroup_with_smallest"** :  regroupe avec la modalité dont l'effectif est minimal.  
   * **méthode "regroup_with_biggest"** : regroupe avec la modalité dont l'effectif est maximal.  
-* **méthode "year"** : lorsque l'algorithme repère une ligne non k-anonymisée, il remplace la modalité donnée sous forme d'année par "année1 ou année2", en rapprochant les années les plus proches.
+* **méthode "with closest"** : lorsque l'algorithme repère une ligne non k-anonymisée, il remplace la modalité donnée sous forme de nombre par "nombre1 ou nombre2", en rapprochant les nombres les plus proches (convient pour les années, par exemple).
 
 ***  
 
