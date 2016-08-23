@@ -1,6 +1,8 @@
 Bienvenue sur l'espace collaboratif portant sur l'anonymisation
 
-Dans ce wiki, il est possible de proposer des modifications ou de compléter les informations mises à la disposition de l'ensemble des personnes concernées ou tout simplement intéressées par le sujet. Ce wiki a vocation à détailler le plus possible les différents aspects de l'anonymisation, tout en expliquant bien la démarche, les procédures et les exemples fournis par le code.
+Dans ce wiki, il est possible de proposer des modifications ou de compléter les informations mises à la disposition de l'ensemble des personnes concernées ou tout simplement intéressées par le sujet. Ce wiki a vocation à détailler le plus possible les différents aspects de l'anonymisation, tout en expliquant bien la démarche, les procédures et les exemples fournis par le code.  
+
+***
 
 # [I. Définition et enjeux](Définition-et-enjeux)
 # [II. Guide de l'anonymisation](Guide-de-l'anonymisation)
@@ -10,7 +12,9 @@ Dans ce wiki, il est possible de proposer des modifications ou de compléter les
 
 ## (&) Des exemples
 * [La base Transparence Santé](Transparence-Santé)
-* [L'enquête "Vols, violences et sécurité"](Sondage)
+* [L'enquête "Vols, violences et sécurité"](Sondage)  
+
+***
 
 ## (&) Bibliographie intelligente:
 ### Au juridique
