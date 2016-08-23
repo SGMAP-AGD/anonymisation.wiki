@@ -12,6 +12,7 @@ Dans ce wiki, il est possible de proposer des modifications ou de compléter les
 
 ## (&) Des exemples
 * [La base Transparence Santé](Transparence-Santé)
+* [La base Équidés](Transparence-Santé)
 * [L'enquête "Vols, violences et sécurité"](Sondage)  
 
 ***
