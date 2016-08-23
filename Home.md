@@ -23,7 +23,7 @@ Dans ce wiki, il est possible de proposer des modifications ou de compléter les
 * Guide du secret statistique
 
 ### Technique
-* [Une introduction claire et en francais de l'anonymisation](http://www.benjamin-nguyen.fr/papers/ss.pdf)
+* [Une introduction claire et en français de l'anonymisation](http://www.benjamin-nguyen.fr/papers/ss.pdf)
 * [Anonymisation des données individuelles](http://jms.insee.fr/files/documents/2015/S09_2_ACTE_V2_BERGEAT_JMS2015.PDF)
 
 ### Revue du web
