@@ -28,7 +28,8 @@ La permutation peut être considérée comme une forme spéciale d'ajout de brui
 ## c. Confidentialité différentielle
 Le principal avantage de la confidentialité différentielle tient au fait que des ensembles de données sont communiques à des tiers en réponse à une demande spécifique, plutôt que d'être publiés sous la forme d'un unique ensemble de données : les aperçus anonymisés sont produits au moyen d'un sous-ensemble de requêtes à l'intention d'un tiers. Le sous-ensemble comprend un bruit aléatoire délibérément ajouté *a posteriori*. Cette technique ne modifie donc pas les données originales - le responsable du traitement des données reste donc en mesure d'identifier des individus dans les résultats des requêtes de confidentialité différentielle. 
 
+# [III. Les sondages](Sondage)
 
-# III. Les outils déjà existants
+# IV. Les outils déjà existants
 
 Voir [la page dédiée aux outils](https://github.com/SGMAP-AGD/anonymisation/wiki/Les-outils).
