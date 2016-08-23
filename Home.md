@@ -4,7 +4,9 @@ Dans ce wiki, il est possible de proposer des modifications ou de compléter les
 
 # [I. Définition et enjeux](Définition-et-enjeux)
 # [II. Guide de l'anonymisation](Guide-de-l'anonymisation)
-# [III. Outils déjà existants](Les-outils)
+# [III. Outils déjà existants](Les-outils)  
+
+***
 
 ## (&) Des exemples
 * [La base Transparence Santé](Transparence-Santé)
