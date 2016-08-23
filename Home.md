@@ -1,4 +1,10 @@
-Bienvenue dans la documentation collaborative portant sur l'anonymisation.
+Bienvenue sur l'espace collaboratif portant sur l'anonymisation
+
+Dans ce wiki, il est possible de proposer des modifications ou de compléter les informations mises à la disposition de l'ensemble des personnes concernées ou tout simplement intéressées par le sujet. Ce wiki a vocation à détailler le plus possible les différents aspects de l'anonymisation, tout en expliquant bien la démarche, les procédures et les exemples fournis par le code.
+
+# Définition et enjeux
+# [Guide de l'anonymisation](Guide-de-l'anonymisation)
+# Outils déjà existants
 
 # Définition et enjeux de l'anonymisation
 
