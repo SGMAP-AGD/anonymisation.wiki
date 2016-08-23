@@ -1,11 +1,12 @@
 Cette base est téléchargeable via le site [data.gouv.fr](https://www.data.gouv.fr/fr/datasets/transparence-sante-1/).  
-* **Attention à la licence**. Un projet d'anonymisation est un traitement de données à caractère personnel et il faut le déclarer à la Cnil.
+
+Le fait qu'elle soit publique ne l'empêche pas d'être une base de données à caractère personnel. Il faut donc faire une déclaration à la CNIL pour la manipuler. 
+L'objectif d'anonymiser ce jeu de données n'est donc pas de permettre son ouverture mais de permettre sa réutilisation sans avoir à faire de déclaration à la CNIL.  
+
+* **Attention à la licence**. Un projet d'anonymisation est un traitement de données à caractère personnel et il faut le déclarer à la CNIL.
 * Le traitement de **la base Équidés** est semblable à l'approche exposée ci-dessous.
 
-Le fait qu'elle soit publique ne l'empêche pas d'être une base de données à caractère personnel. Il faut donc faire une déclaration à la Cnil pour la manipuler. 
-L'objectif d'anonymiser ce jeu de données n'est donc pas de permettre son ouverture mais de permettre sa réutilisation sans avoir à faire de déclaration à la Cnil.
 
-Regardons les étapes de la démarche d'anonymisation sur ce cas précis.
 
 ***
 
