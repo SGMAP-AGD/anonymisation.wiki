@@ -1,4 +1,4 @@
-Bienvenue sur la documentation collaborative du sujet anonymisation.
+Bienvenue dans la documentation collaborative portant sur l'anonymisation.
 
 # Définition et enjeux de l'anonymisation
 
