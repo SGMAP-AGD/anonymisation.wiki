@@ -26,6 +26,7 @@ Dans ce wiki, il est possible de proposer des modifications ou de compléter les
 ### Technique
 * [Une introduction claire et en français de l'anonymisation](http://www.benjamin-nguyen.fr/papers/ss.pdf)
 * [Anonymisation des données individuelles](http://jms.insee.fr/files/documents/2015/S09_2_ACTE_V2_BERGEAT_JMS2015.PDF)
+* [Document de la DREES sur les méthodes d'anonymisation](http://drees.solidarites-sante.gouv.fr/IMG/pdf/4_methodes_d_anonymisation.pdf)
 
 ### Revue du web
 * [Les écueils de l'anonymisation par MD5 sur les données taxis de NY](http://arstechnica.com/tech-policy/2014/06/poorly-anonymized-logs-reveal-nyc-cab-drivers-detailed-whereabouts/)
